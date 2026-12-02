@@ -178,12 +178,13 @@
       "sent_at": "2026-11-27T05:07:20.958576+09:00"
     },
     "4dcd3fa8d6c44a3d7071d80e": {
-      "status": "sending",
+      "status": "sent",
       "fingerprint": "4dcd3fa8d6c44a3d7071d80e",
       "url": "https://pubg.com/ko/news/11419",
       "source": "pubg-patch",
       "app_ids": [],
-      "attempted_at": "2026-12-02T19:31:29.784394+09:00"
+      "message_id": "1577633304533008460",
+      "sent_at": "2026-12-02T19:31:31.349565+09:00"
     }
   }
 }
