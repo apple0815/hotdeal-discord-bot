@@ -187,7 +187,7 @@
       "sent_at": "2026-12-02T19:31:31.349565+09:00"
     },
     "aaf7d0b52e695962f4e2a74c": {
-      "status": "sending",
+      "status": "sent",
       "fingerprint": "aaf7d0b52e695962f4e2a74c",
       "url": "https://store.steampowered.com/app/4232310/",
       "source": "steam-recommendations",
@@ -196,7 +196,8 @@
         "4427620",
         "5564080"
       ],
-      "attempted_at": "2026-12-11T13:20:47.777406+09:00"
+      "message_id": "1580801506943303814",
+      "sent_at": "2026-12-11T13:20:49.426447+09:00"
     }
   }
 }
