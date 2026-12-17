@@ -198,6 +198,18 @@
       ],
       "message_id": "1580801506943303814",
       "sent_at": "2026-12-11T13:20:49.426447+09:00"
+    },
+    "82d84c1b97d8de0d78de68fd": {
+      "status": "sending",
+      "fingerprint": "82d84c1b97d8de0d78de68fd",
+      "url": "https://store.steampowered.com/app/5044050/",
+      "source": "steam-recommendations",
+      "app_ids": [
+        "5044050",
+        "5527970",
+        "4678300"
+      ],
+      "attempted_at": "2026-12-18T02:12:15.539622+09:00"
     }
   }
 }
